@@ -1,6 +1,9 @@
 import { Carro } from '@/src/models/Carro';
 
 export class CarroService {
+    static cadastrar(arg0, arg1) {
+        throw new Error('Method not implemented.');
+    }
     constructor(repository) {
         this.repository = repository;
     }

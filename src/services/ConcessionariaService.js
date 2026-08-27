@@ -41,3 +41,5 @@ export class ConcessionariaService {
         return await this.repository.excluir(id);
     }
 }
+
+ConcessionariaService.cadastrar = undefined;
